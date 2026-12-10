@@ -45,7 +45,7 @@ You can help by:
 - recommending reading paths
 - updating outdated references
 
-Please open an Issue or Pull Request before making substantial changes.
+Please open an Issue or Pull Request before making substantial changes or connect on discord.
 
 ---
 
