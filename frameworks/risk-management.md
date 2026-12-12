@@ -2,7 +2,7 @@
 
 A curated directory of methodologies, impact assessment tools, and risk evaluation frameworks designed to identify, measure, and mitigate hazards across the AI lifecycle.
 
-> **Note** > Project SENTRI does not own or publish these frameworks. This directory exists solely to help learners, researchers, and practitioners navigate official risk management resources.
+> **Note:** Project SENTRI does not own or publish these frameworks. This directory exists solely to help learners, researchers, and practitioners navigate official risk management resources.
 
 ---
 

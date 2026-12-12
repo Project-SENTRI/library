@@ -2,7 +2,7 @@
 
 A curated directory of policy guidance, international regulations, compliance standards, and ethical governance frameworks designed to ensure accountable and transparent AI deployment.
 
-> **Note** > Project SENTRI does not own or publish these frameworks. This directory exists solely to help learners, researchers, and practitioners navigate official governance standards.
+> **Note:** Project SENTRI does not own or publish these frameworks. This directory exists solely to help learners, researchers, and practitioners navigate official governance standards.
 
 ---
 

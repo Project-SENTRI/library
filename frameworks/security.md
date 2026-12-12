@@ -2,7 +2,7 @@
 
 A curated directory of technical standards, threat taxonomies, vulnerability classifications, and red-teaming methodologies designed to secure AI systems against malicious attacks and system failures.
 
-> **Note** > Project SENTRI does not own or publish these frameworks. This directory exists solely to help learners, researchers, and developers navigate technical security standards.
+> **Note:** Project SENTRI does not own or publish these frameworks. This directory exists solely to help learners, researchers, and developers navigate technical security standards.
 
 ---
 
