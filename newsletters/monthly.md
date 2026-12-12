@@ -2,7 +2,7 @@
 
 A curated collection of trusted monthly and bi-weekly digests providing high-level overviews, long-form research breakdowns, and strategic insights across AI safety, governance, cybersecurity, and machine learning.
 
-> **Note** > Project SENTRI does not own, publish, or endorse these newsletters. This directory exists solely to help learners discover reputable educational resources.
+> **Note:** Project SENTRI does not own, publish, or endorse these newsletters. This directory exists solely to help learners discover reputable educational resources.
 
 ---
 

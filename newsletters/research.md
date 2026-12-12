@@ -2,7 +2,7 @@
 
 A curated collection of academic research digests, paper roundups, technical safety updates, and open-source ML research journals.
 
-> **Note** > Project SENTRI does not own, publish, or endorse these research digests. This directory exists solely to help learners discover reputable educational resources.
+> **Note:** Project SENTRI does not own, publish, or endorse these research digests. This directory exists solely to help learners discover reputable educational resources.
 
 ---
 

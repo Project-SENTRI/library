@@ -2,7 +2,7 @@
 
 A curated collection of trusted weekly newsletters covering artificial intelligence, AI safety, cybersecurity, machine learning, open-source software, and emerging technologies.
 
-> **Note** > Project SENTRI does not own, publish, or endorse these newsletters. This directory exists solely to help learners discover reputable educational resources.
+> **Note:** Project SENTRI does not own, publish, or endorse these newsletters. This directory exists solely to help learners discover reputable educational resources.
 
 ---
 
@@ -44,4 +44,4 @@ A curated collection of trusted weekly newsletters covering artificial intellige
 
 - All newsletters listed are free to read (some offer optional paid support tiers).
 - Frequency may shift depending on publication schedules and holiday breaks.
-- Suggestions or corrections? Submit an issue or PR to update this list.
+- Suggestions or corrections? Submit a manual appeal to the SENTRI team through the official Discord server. External contributors should not submit GitHub issues or pull requests.
