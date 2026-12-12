@@ -25,8 +25,3 @@ This section indexes independent non-profit organizations, policy think tanks, a
 * **Focus:** AI Awareness, Attention Economy, Systemic Risk, Public Policy
 * **Description:** A non-profit dedicated to realigning technology with human well-being, raising public and policy awareness about the systemic risks posed by unchecked AI deployment and algorithmic media.
 * **Link:** [Center for Humane Technology](https://www.humanetech.com/)
-
-### 5. AI Incident Database (AIID)
-* **Focus:** Incident Tracking, Risk Analysis, Preventative Safety
-* **Description:** An open-source, crowd-sourced repository that indexes real-world failures, harms, and unexpected behaviors caused by deployed AI systems to help developers and policymakers learn from past mistakes.
-* **Link:** [AI Incident Database](https://incidentdatabase.ai/)

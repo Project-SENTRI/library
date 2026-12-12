@@ -38,7 +38,7 @@ Where applicable, each entry should include:
 9. Maintenance status (active, archived, deprecated, or unknown).
 10. Known limitations, caveats, or conflicts of interest.
 
-Do not invent missing metadata. Mark unknown fields as unknown or omit them.
+Do not invent missing metadata. Mark unknown fields as unknown or omit them. Some legacy entries have not yet been normalized to this full metadata standard; missing fields must not be interpreted as verified. During maintenance, prioritize source verification, last-checked dates, access conditions, and limitations.
 
 ## Dataset and benchmark distinctions
 A benchmark is an evaluation design or suite; a dataset is a collection of data; a corpus may contain examples or text; an incident archive records reported events. These are related but not interchangeable. Categorize each item by its actual function and describe what it can and cannot establish.

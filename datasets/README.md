@@ -11,6 +11,13 @@ This section indexes resources used in AI safety and AI security research, evalu
 
 Do not describe these categories as interchangeable.
 
+## Indexes
+- [Evaluation and capability datasets](evaluation.md)
+- [General and foundation datasets](general.md)
+- [Safety and alignment datasets](safety.md)
+- [Security and vulnerability resources](security.md)
+- [Incident archives](incidents.md)
+
 ## Required entry information
 Include the official source, maintainer/provider, intended purpose, license, availability, version or date, and known limitations where available. Distinguish the dataset's license from the license of associated code or documentation. Do not assume that public availability permits redistribution.
 

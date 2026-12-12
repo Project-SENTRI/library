@@ -4649,8 +4649,6 @@ The horizontal position of a point within a coordinate system.
 ## Cross-Validation (X-Val)
 A model evaluation technique that repeatedly partitions data into training and validation sets to estimate generalization performance.
 
-## Explainability
-The degree to which humans can understand how and why an AI system produces its outputs.
 
 ## Explainability Report
 A document summarizing the methods and results used to interpret an AI model's decisions.
@@ -5018,7 +5016,7 @@ A deployment strategy that leaves minimal or no persistent software installation
 
 ## Contributing
 
-Suggestions for new glossary entries, improvements, or corrections are welcome through issues and pull requests.
+Suggestions for new glossary entries, improvements, or corrections must be submitted through the manual appeal process on the official Project SENTRI Discord server. External contributors should not open GitHub issues or pull requests; maintainers review and integrate accepted changes with attribution.
 
 ---
 
