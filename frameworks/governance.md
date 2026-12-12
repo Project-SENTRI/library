@@ -8,7 +8,7 @@ A curated directory of policy guidance, international regulations, compliance st
 
 | Framework / Standard | Publishing Body | Domain | Status / Type | Target Audience | Primary Focus | Official Link |
 |----------------------|-----------------|--------|---------------|-----------------|---------------|---------------|
-| EU AI Act Framework | European Union | AI Regulation | Binding Law | Enterprise, Developers, Policy | Risk classification (Prohibited, High, Limited) and legal compliance requirements. | [artificialintelligenceact.eu](https://artificialintelligenceact.eu/) |
+| EU AI Act Framework | European Union | AI Regulation | Binding Law | Enterprise, Developers, Policy | Risk classification (Prohibited, High, Limited) and legal compliance requirements. | [EUR-Lex — Regulation (EU) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng) |
 | ISO/IEC 42001:2023 | ISO / IEC | AI Management Systems | International Standard | Enterprise, Auditors | Certification standard for establishing, implementing, and continually improving AI management. | [iso.org/standard/81230.html](https://www.iso.org/standard/81230.html) |
 | OECD AI Principles | OECD | Global AI Policy | International Policy Guidance | Policymakers, Executives | Global principles for trustworthy AI (inclusive growth, human-centric values, transparency, accountability). | [oecd.ai/en/ai-principles](https://oecd.ai/en/ai-principles) |
 | NIST AI RMF (Govern Function) | NIST (US) | AI Policy & Culture | Voluntary Guidance | Public & Private Sector | Establishing organizational risk culture, governance policies, and accountability across the AI lifecycle. | [nist.gov/itl/ai-risk-management-framework](https://www.nist.gov/itl/ai-risk-management-framework) |

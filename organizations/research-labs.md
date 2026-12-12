@@ -8,7 +8,7 @@ This section indexes dedicated technical research labs, independent institutes, 
 
 ### 1. Alignment Research Center (ARC)
 * **Focus:** Eliciting Latent Knowledge (ELK), Theoretical Alignment, Model Evaluations
-* **Description:** An independent non-profit research organization dedicated to aligning future machine learning models with human interests, with a separate evaluation branch (ARC Evals / METR) focused on frontier model threat assessments.
+* **Description:** An independent research organization focused on technical alignment questions. ARC Evals was a distinct evaluation effort associated with the ARC ecosystem; it later continued as METR. Do not describe METR as a current ARC branch.
 * **Link:** [Alignment Research Center](https://www.alignment.org/)
 
 ### 2. Machine Intelligence Research Institute (MIRI)
@@ -18,7 +18,7 @@ This section indexes dedicated technical research labs, independent institutes, 
 
 ### 3. METR (Model Evaluation and Threat Research)
 * **Focus:** Autonomous Capabilities, Red Teaming, Cyber Risk, Frontier Evaluations
-* **Description:** Formerly ARC Evals, METR is an independent non-profit research organization that develops methodologies and benchmarks to evaluate dangerous capabilities and autonomy in frontier AI models.
+* **Description:** METR (formerly ARC Evals) is an independent research organization that develops methods and evaluations for measuring AI system capabilities, autonomy, and associated risks.
 * **Link:** [METR Website](https://metr.org/)
 
 ### 4. Redwood Research

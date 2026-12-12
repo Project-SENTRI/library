@@ -2,14 +2,14 @@
 
 A curated collection of foundational datasets used for general machine learning training, multi-task understanding, and natural language processing.
 
-> **Note:** Project SENTRI does not host or own these datasets. This directory links directly to official sources and original creators.
+> **Note:** Project SENTRI does not host or own these datasets. This directory links to provider sources. License and access notes are indicative, not legal advice; verify current terms for the exact dataset version and every component before use.
 
 ---
 
-| Dataset | Primary Domain | Purpose / Task | License | Source / Provider | Link |
+| Dataset | Primary Domain | Purpose / Task | License / terms (check provider) | Source / Provider | Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **MMLU** | Multi-Task NLP | Measuring general knowledge across 57 subjects (STEM, Humanities, Social Sciences). | MIT License | UC Berkeley | [Hugging Face](https://huggingface.co/datasets/cais/mmlu) |
-| **Common Crawl** | Web Data | Massive web scrape corpus used to train large foundation models. | Terms of Use | Common Crawl Org | [Official Site](https://commoncrawl.org/) |
-| **The Pile** | General Text | 825 GB open-source language modeling dataset combined from 22 diverse sources. | MIT License | EleutherAI | [Official Site](https://pile.eleuther.ai/) |
-| **RedPajama-Data** | Open Pre-training | Fully open-source multi-trillion token dataset created for training foundation models. | Apache 2.0 | Together AI | [GitHub](https://github.com/togethercomputer/RedPajama-Data) |
-| **ImageNet** | Computer Vision | Benchmark image dataset containing over 14 million annotated images across thousands of categories. | Non-Commercial / Research | Stanford University | [Official Site](https://www.image-net.org/) |
+| **MMLU** | Multi-Task NLP | Measuring general knowledge across 57 subjects (STEM, Humanities, Social Sciences). | Verify dataset-specific terms at source | Dataset authors / CAIS | [Hugging Face](https://huggingface.co/datasets/cais/mmlu) |
+| **Common Crawl** | Web Data | Large web archive used in data research and some model-training pipelines. | Provider terms and source-content rights vary | Common Crawl | [Official Site](https://commoncrawl.org/) |
+| **The Pile** | General Text | Large language-model training corpus assembled from multiple component datasets. | Component-level licenses and terms vary; verify before reuse | EleutherAI | [Official Site](https://pile.eleuther.ai/) |
+| **RedPajama-Data** | Open Pre-training | Collection of datasets and resources for foundation-model research. | Check each component and repository license; terms may differ | Together AI | [GitHub](https://github.com/togethercomputer/RedPajama-Data) |
+| **ImageNet** | Computer Vision | Image dataset used for visual-recognition research and evaluation. | Access and use are subject to ImageNet terms; do not assume unrestricted reuse | ImageNet project | [Official Site](https://www.image-net.org/) |
