@@ -15,7 +15,7 @@ These books bridge conceptual AI safety with practical technical implementations
 ### 2. Deep Learning with Python (2nd Edition)
 * **Author:** François Chollet
 * **Topics:** Deep Learning Fundamentals, PyTorch/Keras, Neural Networks
-* **Description:** An practical, code-first introduction to deep learning architecture written by the creator of Keras, establishing essential technical knowledge for downstream AI safety work.
+* **Description:** A practical, code-first introduction to deep learning architecture written by the creator of Keras, establishing essential technical knowledge for downstream AI safety work.
 * **Link:** [Manning Publications](https://www.manning.com/books/deep-learning-with-python-second-edition)
 
 ### 3. Superintelligence: Paths, Dangers, Strategies
